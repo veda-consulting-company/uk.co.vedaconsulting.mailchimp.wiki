@@ -1,0 +1,14 @@
+==How to Install==
+
+See also: [[README.md | https://github.com/veda-consulting/uk.co.vedaconsulting.mailchimp/blob/master/README.md]]
+
+# Download extension from https://github.com/veda-consulting/uk.co.vedaconsulting.mailchimp/releases/latest.
+#Unzip / untar the package and place it in your configured extensions directory.
+#When you reload the Manage Extensions page the new “Mailchimp” extension should be listed with an Install link.
+#Proceed with install.
+
+Before the extension can be used you must set up your API keys...<br />
+<br />
+To get your accounts API you should follow these instructions http://kb.mailchimp.com/accounts/management/about-api-keys<br />
+<br />
+Once you’ve setup your Mailchimp API key it can be added to CiviCRM through "Mailings >> Mailchimp Settings" screen, with url https://<>/civicrm/mailchimp/settings?reset=1. Using “Save & Test” button will test that a connection can be made to your Mailchimp account, and if your API settings are correct.
