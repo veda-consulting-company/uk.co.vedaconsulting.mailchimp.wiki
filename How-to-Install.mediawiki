@@ -1,4 +1,3 @@
-==How to Install==
 
 See also: [[README.md | https://github.com/veda-consulting/uk.co.vedaconsulting.mailchimp/blob/master/README.md]]
 
